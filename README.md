@@ -1,0 +1,1 @@
+# gorengkartu-yuk-pasti-bisalagi
